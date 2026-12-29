@@ -42,19 +42,16 @@ const YearList = ({ year }: YearListProps) => {
     return blog.year === year;
   });
 
-  const handleLinkClick = (blogDate: any) => {
-    const detailPageUrl = `/blog/${blogDate.year}/${blogDate.month}/${blogDate.date}/index.html`;
-    window.location.href = detailPageUrl;
-    //later navigateを使えるようにするには、バックエンドから url をとってくる必要があるっぽい(?)
-    //later const detailPageUrl = `/blog/${blogDate.year}/${blogDate.month}/${blogDate.date}/`;
-    //later navigate(detailPageUrl);
-  };
   return (
     <div className="year-list-body">
       <h2 style={{ textAlign: 'center' }}> {year}年の記事一覧</h2>
       <div className="card-container">
         {filteredArticles.map((blogDate) => (
-          <div key={blogDate.id} onClick={() => handleLinkClick(blogDate)} className="card">
+          <a
+            key={blogDate.id}
+            href={`/blog/${blogDate.year}/${blogDate.month}/${blogDate.date}/index.html`}
+            className="card"
+          >
             <span className="card-date">
               {blogDate.year}/{blogDate.month}/{blogDate.date}
             </span>
@@ -68,7 +65,7 @@ const YearList = ({ year }: YearListProps) => {
               />
             )}
             {blogDate.image === 'noimage' && <div className="no-image">no image</div>}
-          </div>
+          </a>
         ))}
       </div>
     </div>

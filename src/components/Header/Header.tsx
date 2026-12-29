@@ -31,7 +31,7 @@ const Header = () => {
           kkoisland
         </div>
         <a
-          href="https://kkoisland.github.io/"
+          href="https://www.kkoisland.com/"
           target="_blank"
           rel="noreferrer"
           className="profile-link"

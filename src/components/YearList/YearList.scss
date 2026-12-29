@@ -14,6 +14,9 @@
 }
 
 .card {
+  display: block;
+  color: inherit;
+  text-decoration: none;
   flex: 0 0 calc(33.33% - 1rem); /* カードの幅を均等に設定 */
   box-sizing: border-box; /* ボーダーボックスモデルを使用して幅を計算 */
   justify-content: space-around;

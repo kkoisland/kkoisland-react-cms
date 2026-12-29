@@ -11,6 +11,7 @@ function App() {
       <Header />
       <Routes>
         <Route path="/" element={<YearList year="2018" />} />
+        <Route path="/index.html" element={<YearList year="2018" />} />
         <Route path="/2005" element={<YearList year="2005" />} />
         <Route path="/2006" element={<YearList year="2006" />} />
         <Route path="/2007" element={<YearList year="2007" />} />
